@@ -18,5 +18,13 @@ _Image of template gallery_
 _image of homepage_
 2.Select **blank presentation** or the + sign 
 __image of the + sign__
-###Editing Slides
-There are 
+
+### Editing Slides
+Once you have selected either your template or your blank presentation, you are ready to begin editing! From here you are able to **name, add text, add images, change the theme, add a transition, and adjust the layout** of your presentation and each slide to your liking! 
+#### Naming your Presentation
+1.Select the **Untitled Presentation** in the top left corner of the editing screen
+_Image of Editing Screen and Untitled presentation_
+2.highlight the text
+_image of highlighted text_
+3.name the type the desired name of the presentation and press **Enter** to save it
+_image of new name_ 
