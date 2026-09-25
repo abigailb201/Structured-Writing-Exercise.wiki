@@ -13,7 +13,7 @@ Google Slides is a cloud-based online software that allows everyday users to cre
 2. Select **Template Gallery**
 _Image of template gallery_
 3. Choose a template that best fits the kind of presentation you are looking to create!
-###Selecting a blank presentation
+### Selecting a blank presentation
 1. Navigate to Google Slides Homepage
 _image of homepage_
 2.Select **blank presentation** or the + sign 
@@ -27,4 +27,9 @@ _Image of Editing Screen and Untitled presentation_
 2.highlight the text
 _image of highlighted text_
 3.name the type the desired name of the presentation and press **Enter** to save it
-_image of new name_ 
+_image of new name_
+#### Changing the Theme
+#### Adding Text
+#### Adding Images
+#### Adding Transitions
+#### Adjusting the Layout
