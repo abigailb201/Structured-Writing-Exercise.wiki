@@ -9,4 +9,5 @@
 Google Slides is a cloud-based online software that allows everyday users to create, edit, and present slideshows with real-time collaborators. Slides allows for two major presentation creation avenues: selecting a pre-programmed template or selecting a completely blank presentation. A template offers a pre-programmed theme and layout where the user simply inputs their own text and images. A blank presentation starts from scratch- having the user choose their own theme and layout of each slide, as well as inputting their text and images. 
 ###Selecting a template
 1. Navigate to Google Slides Homepage
-2. Step 2....
+![image](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/rufous-5111260_640.jpg)
+2. Step 2.
