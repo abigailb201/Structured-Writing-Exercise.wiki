@@ -1,5 +1,5 @@
 ## User Guide for Google Slides
-### What is Google SLides?
+### What is Google Slides?
 Google Slides is a cloud-based online software that allows everyday users to create, edit, and present slideshows with real-time collaborators. 
 
 ### Detailed Overview
