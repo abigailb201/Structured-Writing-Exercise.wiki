@@ -1,16 +1,12 @@
 ## User Guide for Google Slides
+# Table of Contents
+1. [What is Google Slides?](#What-is-Google-Slides?)
+2. [Selecting a template](#Selecting-a-template)
+3. [Selecting a blank presentation](#Selecting-a-blank-presentation)
+4. [Editing slides](#Editing-slides)
+5. [How to present](#How-to-present)
 ### What is Google Slides?
-Google Slides is a cloud-based online software that allows everyday users to create, edit, and present slideshows with real-time collaborators. 
-
-### Detailed Overview
-Google Slides is designed to be used by everyday consumers like students and corporate employees that need to create and present slide decks in an online collaborative environment without needing to access PowerPoint. It Provides:
-1. various templates for users to choose from 
-1. blank slides for users to start from scratch
-1. various themes for users to choose from
-1. several layout options
-1. recording of presentations
-1. various transition animations and effects
-Users _do_ need to have a Gmail account to log in and use the software, but everything is saved automatically to Google Drive and can be accessed from anywhere on any device. 
-
-### Example
-A student needs to create, edit, and present a slide deck on a book they've read. They log into their Gmail account, open Google Slides, choose from a template or a blank slide, and begin editing. the software saves every change so the student can return to their work when needed, and the student is able to share the presentation with their instructor, and present it from any accessible device.
+Google Slides is a cloud-based online software that allows everyday users to create, edit, and present slideshows with real-time collaborators. Slides allows for two major presentation creation avenues: selecting a pre-programmed template or selecting a completely blank presentation. A template offers a pre-programmed theme and layout where the user simply inputs their own text and images. A blank presentation starts from scratch- having the user choose their own theme and layout of each slide, as well as inputting their text and images. 
+###Selecting a template
+1. Navigate to Google Slides Homepage
+2. Step 2....
