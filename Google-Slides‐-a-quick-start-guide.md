@@ -19,7 +19,6 @@ _Image of template gallery_
 ***
 ### Selecting a blank presentation
 1. Navigate to Google Slides Homepage
-_image of homepage_
 2.Select **blank presentation** or the + sign 
 __image of the + sign__
 ***
@@ -87,8 +86,9 @@ If the pre-programmed slide layout isn't the way you want to present your inform
 2. Choose the new layout that you'd like to use
 *** This new layout will apply to all new slides added to your presentation, so make sure you change it back if you only need to change the layout of one slide!**
 ***
-
-
+#### How to Present
+Once you've decided that your presentation is ready, you are ready to present! 
+Simply Select **Slideshow** and Slides will enter full screen mode with all of your edits applied and saved!
 
   
   
