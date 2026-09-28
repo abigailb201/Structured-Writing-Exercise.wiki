@@ -80,6 +80,13 @@ As you move from slide to slide during your presentation, using Transitions can 
 4. select **play** before applying the transition to see how it looks
 5. Select **Apply to all slides** if applicable
 ***
+#### Adjusting the layout
+If the pre-programmed slide layout isn't the way you want to present your information, you can adjust the lay out by either **choosing a different pre-programmed layout** or **choosing a blank slide and adding text**
+**Choosing a different slide layout:**
+1. Select **layout* _image_
+2. Choose the new layout that you'd like to use
+*** This new layout will apply to all new slides added to your presentation, so make sure you change it back if you only need to change the layout of one slide!**
+***
 
 
 
