@@ -7,18 +7,22 @@
 5. [How to present](#How-to-present)
 ### What is Google Slides?
 Google Slides is a cloud-based online software that allows everyday users to create, edit, and present slideshows with real-time collaborators. Slides allows for two major presentation creation avenues: selecting a pre-programmed template or selecting a completely blank presentation. A template offers a pre-programmed theme and layout where the user simply inputs their own text and images. A blank presentation starts from scratch- having the user choose their own theme and layout of each slide, as well as inputting their text and images. 
+
+***
+
 ### Selecting a Template
 1. Navigate to Google Slides Homepage
 ![image](https://github.com/abigailb201/Structured-Writing-Exercise/blob/main/Screenshot%202026-09-25%2012.39.16%20PM.png)
 2. Select **Template Gallery**
 _Image of template gallery_
 3. Choose a template that best fits the kind of presentation you are looking to create!
+***
 ### Selecting a blank presentation
 1. Navigate to Google Slides Homepage
 _image of homepage_
 2.Select **blank presentation** or the + sign 
 __image of the + sign__
-
+***
 ### Editing Slides
 Once you have selected either your template or your blank presentation, you are ready to begin editing! From here you are able to **name, add text, add images, change the theme, add a transition, and adjust the layout** of your presentation and each slide to your liking! 
 #### Naming your Presentation
@@ -30,30 +34,43 @@ _image of highlighted text_
 
 3.name the type the desired name of the presentation and press **Enter** to save it
 _image of new name_
+***
 #### Changing the Theme
 1. Select **Theme**  _image of theme_
 2. Scroll through pre-programmed theme options or **import theme**
 3. Select the theme you want to use. it applies automatically to the entire presentation. _image of theme on presentation_
+***
 #### Adding Text
  ***If you're using the pre-programmed slide layout, simply select the text box you want to add the text to, and the cursor will begin flashing for you to begin adding your text** _image of regular slide layout title slide and regular_
 1. Select **text box** _image of text box_
 2. use the cross hair cursor to drag the text box to your desired size _animation of making text box_
 3. select the newly made text box to begin adding your text
+***
 #### Adding Images
-There are two main methods of inserting an image into your presentation: **uploading an image from your computer** and **Selecting an image from the internet** and **Uploading an image from your computer**
-To Upload a saved image from your computer
-1. select **insert** _image_
-2. hover your sursor over **image**
-3. When the side menu opens select **Upload from computer** _image_
-4. 
-#### Adding Transitions
-#### Adjusting the Layout
+There are two main methods of inserting an image into your presentation: **uploading an image from your computer** and **Selecting an image from the internet** 
 
 <details>
-  <summary>Click here to expand the toggle</summary>
-  
-  ### You can use Markdown inside!
-  * Bullet points work great
-  * **Bold text** or `inline code`
-  
+
+  <summary>To Upload a saved image from your computer</summary>
+  1. select **insert** _image_
+  2. hover your sursor over **image**
+  3. When the side menu opens select **Upload from computer** _image_
+  4. Select the image you want to upload
+
 </details>
+
+<details>
+
+  <summary> To add image from the internet</summary>
+  1. Select **insert** _image_
+  2. Hover your cursor over **image**
+  3. Select **stock and web* _image_
+  4. search the kind of image you're looking for _image_
+  5. select the image, it will immediately appear on your presentation for you to edit
+
+</details>
+
+
+
+  
+  
