@@ -70,6 +70,17 @@ There are two main methods of inserting an image into your presentation: **uploa
 
 </details>
 
+***
+#### Adding Transitions
+As you move from slide to slide during your presentation, using Transitions can add personality, emphasis, and flair to your topic! 
+**To Add a Transition:**
+1. Select **Transition** _image_
+2. Select once of the pre-programmed transitions from the menu
+3. edit the length of the transition
+4. select **play** before applying the transition to see how it looks
+5. Select **Apply to all slides** if applicable
+***
+
 
 
   
