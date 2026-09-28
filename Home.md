@@ -1,1 +1,1 @@
-Welcome to the Structured-Writing-Exercise wiki!
+Welcome to the Structured-Writing-Exercise wik
