@@ -114,16 +114,11 @@ There are two main methods of inserting an image into your presentation: **uploa
   2. Hover your cursor over **image**
   3. Select **stock and web* 
 <div align="left">
-         <img src="" style="width:100%;">
+         <img src="https://github.com/abigailb201/Structured-Writing-Exercise/blob/main/Screenshot%202026-09-28%2011.37.48%20AM.png" style="width:100%;">
       </a>
 </div>
 
-  4. search the kind of image you're lookinhttps://github.com/abigailb201/Structured-Writing-Exercise/blob/main/Screenshot%202026-09-28%2011.37.32%20AM.pngg for 
-<div align="left">
-         <img src="https://github.com/abigailb201/Structured-Writing-Exercise/blob/main/Screenshot%202026-09-28%2011.32.09%20AM.png" style="width:100%;">
-      </a>
-</div>
-
+  4. search the kind of image you're looking for
   5. select the image, it will immediately appear on your presentation for you to edit
 
 </details>
